@@ -31,8 +31,4 @@ Profesional, trabajador y siempre dispuesto a enfrentar nuevos retos. 💡💪
     Innovador y con iniciativa para experimentar ideas nuevas 🚀
     Buen manejo del trabajo en equipo y comunicación clara 🗣️
 
-📫 Contacto
-
-    Instagram: @dariio_mv 📸
-    GitHub: Dario Monrabal 🐱
 
